@@ -1,0 +1,22 @@
+Conclusiones del Proyecto de Automatización con Karate
+
+Durante la ejecución de las pruebas automatizadas, se identificaron varios aspectos relevantes en relación con la estructura y comportamiento del servicio:
+
+1. Formato de Respuesta No Estándar:
+   - Se detectó que el servicio no retorna respuestas en el formato JSON estándar esperado.
+   - En lugar de objetos JSON estructurados, el servicio devuelve respuestas en formato de cadena simple (string).
+   - Esta situación se presentó principalmente en los escenarios de respuesta exitosa
+
+2. Adaptaciones Realizadas:
+   - Fue necesario implementar un manejo especial para procesar las respuestas del servicio.
+   - Se ajustaron las validaciones para aceptar y procesar respuestas en formato string.
+   - Esta adaptación permitió que todos los escenarios se ejecutaran exitosamente.
+
+3. Áreas de Mejora en el Servicio:
+   - Ausencia de mensajes explícitos de éxito en las respuestas.
+   - Falta de estandarización en el formato de las respuestas.
+
+4. Recomendaciones:
+   - Estandarizar el formato de respuesta a JSON en todos los endpoints.
+   - Implementar mensajes claros de éxito/error en las respuestas.
+
